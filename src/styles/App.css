@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f7fa;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Button Styles */
+.btn-primary,
+.btn-add,
+.btn-next,
+.btn-previous,
+.btn-complete,
+.btn-export,
+.btn-restart {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary,
+.btn-add,
+.btn-next,
+.btn-complete,
+.btn-export {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled),
+.btn-add:hover,
+.btn-next:hover,
+.btn-complete:hover,
+.btn-export:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:disabled,
+.btn-add:disabled,
+.btn-next:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-previous {
+  background-color: #757575;
+  color: white;
+}
+
+.btn-previous:hover:not(:disabled) {
+  background-color: #616161;
+}
+
+.btn-previous:disabled {
+  background-color: #e0e0e0;
+  color: #999;
+}
+
+.btn-restart {
+  background-color: #2196F3;
+  color: white;
+}
+
+.btn-restart:hover {
+  background-color: #1976D2;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 0 5px;
+  transition: color 0.2s;
+}
+
+.remove-btn:hover {
+  color: #b71c1c;
+}
+
+/* Input Styles */
+.text-input,
+.select-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.text-input:focus,
+.select-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .two-column-layout {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}

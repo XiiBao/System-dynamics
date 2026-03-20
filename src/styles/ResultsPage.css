@@ -1,0 +1,276 @@
+.results-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.error-state {
+  background: white;
+  padding: 60px 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.results-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.results-header h1 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.project-name {
+  font-size: 20px;
+  color: #666;
+  font-weight: 500;
+}
+
+.results-controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.btn-export,
+.btn-restart {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-export {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn-export:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+.btn-restart {
+  background-color: #2196F3;
+  color: white;
+}
+
+.btn-restart:hover {
+  background-color: #1976D2;
+  transform: translateY(-2px);
+}
+
+.results-content {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.results-section {
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.results-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.results-section h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #4CAF50;
+  display: inline-block;
+}
+
+.overview-box {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-left: 4px solid #4CAF50;
+  border-radius: 6px;
+}
+
+.overview-box h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.overview-box p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.count {
+  font-weight: 600;
+  color: #4CAF50;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.element-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.element-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.causal-table {
+  overflow-x: auto;
+}
+
+.causal-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.causal-table th,
+.causal-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.causal-table th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  color: #333;
+}
+
+.causal-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.loops-summary,
+.quantities-summary,
+.narratives-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.loop-summary,
+.quantity-summary,
+.narrative-summary {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 4px solid #4CAF50;
+}
+
+.loop-summary h4,
+.quantity-summary h4,
+.narrative-summary h4 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.quantity-summary p,
+.narrative-summary p {
+  color: #666;
+  margin: 5px 0;
+}
+
+.model-stats {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.model-stats h2 {
+  border-bottom-color: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-number {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.next-steps {
+  background-color: #e8f5e9;
+  border-left-color: #4CAF50;
+}
+
+.steps-list {
+  display: grid;
+  gap: 20px;
+}
+
+.step-item {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  border-left: 4px solid #4CAF50;
+}
+
+.step-item h4 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.step-item p {
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .results-content {
+    padding: 20px;
+  }
+
+  .results-controls {
+    flex-direction: column;
+  }
+
+  .btn-export,
+  .btn-restart {
+    width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

@@ -1,0 +1,101 @@
+.step-card {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.step-card h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.step-description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.input-section,
+.element-input,
+.loop-input-section,
+.quantity-input-section,
+.narrative-input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-section label,
+.element-input label,
+.loop-input-section label,
+.quantity-input-section label,
+.narrative-input-section label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.element-input {
+  display: flex;
+  gap: 10px;
+}
+
+.element-input .text-input {
+  flex: 1;
+}
+
+.element-input .btn-add {
+  flex-shrink: 0;
+}
+
+.suggestions {
+  background-color: #f0f7ff;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #2196F3;
+}
+
+.suggestions .label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.suggestion-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  padding: 8px 16px;
+  background-color: white;
+  border: 1px solid #2196F3;
+  color: #2196F3;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.chip:hover:not(:disabled) {
+  background-color: #2196F3;
+  color: white;
+}
+
+.chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.elements-list,
+.links-list,
+.loops-list,
+.quantities-list,
+.narratives-list {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  border:2px;
+}
